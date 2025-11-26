@@ -1,0 +1,28 @@
+.container{
+    text-align: center;
+    margin-top: 23px;
+}
+table{
+    margin: auto;
+}
+input{
+    width: auto;
+    background-color: rgb(206, 207, 207);
+    font-size: 34px;
+    border: 3px solid green;
+    border-radius: 18px;
+}
+button{
+    font-size: 40px;
+    background-color: rgb(165, 172, 170);
+    width: 102px;
+    height: 58px;
+    color: rgb(22, 22, 23);
+    border-radius: 30px;
+}
+.calculator{
+    background-color:rgb(240, 211, 240) ;
+    padding: 23px;
+    display: inline-block;
+    border-radius: 20px;
+}
